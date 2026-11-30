@@ -1,0 +1,122 @@
+:root {
+  font-family: "Livvic", Arial, sans-serif;
+  color: #ffffff;
+  background: #012f34;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Livvic", Arial, sans-serif;
+}
+
+.clients-section {
+  position: relative;
+  isolation: isolate;
+  min-height: 437px;
+  overflow: hidden;
+  padding: 140px 24px;
+  background: #012f34;
+  color: #ffffff;
+}
+
+.clients-section__decoration {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 200px;
+  pointer-events: none;
+}
+
+.clients-section__content {
+  position: relative;
+  z-index: 1;
+  width: min(1110px, 100%);
+  margin-inline: auto;
+}
+
+.clients-section__title {
+  width: min(920px, 100%);
+  margin: 0 auto;
+  color: inherit;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+  text-align: center;
+}
+
+.clients-section__logos {
+  display: flex;
+  min-height: 45px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 64px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.clients-section__logos li {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.clients-section__logos li:nth-child(-n + 4) {
+  padding-top: 6px;
+}
+
+.clients-section__logos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 900px) {
+  .clients-section {
+    min-height: 0;
+    padding-block: 112px;
+  }
+
+  .clients-section__logos {
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 48px;
+    row-gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .clients-section {
+    padding-block: 88px;
+  }
+
+  .clients-section__decoration {
+    display: none;
+  }
+
+  .clients-section__title {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  .clients-section__logos {
+    margin-top: 48px;
+  }
+}
