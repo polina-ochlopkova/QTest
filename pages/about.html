@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meet the Directors | QTest</title>
 
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/variables.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <script src="../js/main.js" defer></script>
   </head>
 
   <body>
@@ -16,9 +18,9 @@
 
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="/index.html">Home</a></li>
-        <li><a href="/pages/about.html">About</a></li>
-        <li><a href="/pages/contact.html">Contact</a></li>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
 
@@ -32,7 +34,7 @@
           <li class="director-card">
             <img
               class="director-card__photo"
-              src="/assets/images/nikita-marks.png"
+              src="../assets/images/nikita-marks.png"
               alt="Nikita Marks"
               width="100"
               height="100"
@@ -52,7 +54,7 @@
           <li class="director-card">
             <img
               class="director-card__photo"
-              src="/assets/images/cristian-duncan.png"
+              src="../assets/images/cristian-duncan.png"
               alt="Cristian Duncan"
               width="100"
               height="100"
@@ -72,7 +74,7 @@
           <li class="director-card">
             <img
               class="director-card__photo"
-              src="/assets/images/cruz-hamer.png"
+              src="../assets/images/cruz-hamer.png"
               alt="Cruz Hamer"
               width="100"
               height="100"
@@ -92,7 +94,7 @@
           <li class="director-card">
             <img
               class="director-card__photo"
-              src="/assets/images/drake-heaton.png"
+              src="../assets/images/drake-heaton.png"
               alt="Drake Heaton"
               width="100"
               height="100"
@@ -112,7 +114,7 @@
           <li class="director-card">
             <img
               class="director-card__photo"
-              src="/assets/images/griffin-wise.png"
+              src="../assets/images/griffin-wise.png"
               alt="Griffin Wise"
               width="100"
               height="100"
@@ -132,10 +134,33 @@
           <li class="director-card director-card--quote">
             <h3 class="director-card__name">Aden Allan</h3>
 
-            <p class="director-card__quote">
-              "Empowered teams create truly amazing products. Set the north star
-              and let them follow it."
+            <p class="director-card__quote" id="quote-text">
+              Empowered teams create truly amazing products. Set the north star
+              and let them follow it.
             </p>
+
+            <div class="quote-controls">
+              <button
+                class="quote-dot active"
+                type="button"
+                aria-label="Quote 1"
+                aria-pressed="true"
+              ></button>
+
+              <button
+                class="quote-dot"
+                type="button"
+                aria-label="Quote 2"
+                aria-pressed="false"
+              ></button>
+
+              <button
+                class="quote-dot"
+                type="button"
+                aria-label="Quote 3"
+                aria-pressed="false"
+              ></button>
+            </div>
 
             <div class="director-card__socials">
               <a href="#" aria-label="Twitter">♥</a>
