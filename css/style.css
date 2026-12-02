@@ -1,6 +1,6 @@
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
+  margin: 0;
+  font-family: Arial, sans-serif;
 }
 
 .directors {
@@ -90,6 +90,80 @@ body {
 
 .director-card__toggle:hover {
   background-color: var(--directors-accent);
+}
+.cta {
+  background-color: #f67e7e;
+  color: #002529;
+  min-height: 200px;
+  padding: 50px max(calc((100% - 1110px) / 2), 24px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cta h2 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.cta__button {
+  color: #002529;
+  border: 1px solid #002529;
+  border-radius: 25px;
+  padding: 10px 24px;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  background-color: #002529;
+  color: white;
+  min-height: 200px;
+  padding: 48px max(calc((100% - 1110px) / 2), 24px);
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+footer .links {
+  display: flex;
+  gap: 20px;
+}
+
+footer .address {
+  color: #cccccc;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+footer .right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer .social {
+  display: flex;
+  gap: 15px;
+}
+footer .logo {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+footer .right p {
+  font-size: 10px;
 }
 
 /* ---- Home page features ---- */
@@ -197,8 +271,16 @@ body {
   height: 200px;
   background-color: var(--features-circle);
   background-image:
-    radial-gradient(circle 30px at 100% 96px, var(--features-circle) 99%, transparent 100%),
-    radial-gradient(circle 98px at 100% 98px, var(--features-shape) 99%, transparent 100%);
+    radial-gradient(
+      circle 30px at 100% 96px,
+      var(--features-circle) 99%,
+      transparent 100%
+    ),
+    radial-gradient(
+      circle 98px at 100% 98px,
+      var(--features-shape) 99%,
+      transparent 100%
+    );
 }
 
 /* horizontal stripes */
@@ -224,7 +306,12 @@ body {
   left: 0;
   width: 56px;
   height: 42px;
-  background: radial-gradient(circle, var(--features-mint) 0 2px, transparent 2.5px) 0 0 / 7px 7px;
+  background: radial-gradient(
+      circle,
+      var(--features-mint) 0 2px,
+      transparent 2.5px
+    )
+    0 0 / 7px 7px;
 }
 
 /* Last director card */
