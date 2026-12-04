@@ -3,168 +3,231 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="/css/style1.css" />
     <title>Meet the Directors | QTest</title>
-
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/variables.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="/css/style.css" />
   </head>
 
   <body>
-    <h1>QTest</h1>
+    <main>
+      <section class="about-hero" aria-labelledby="about-title">
+        <img
+          class="about-hero__decoration"
+          src="./../assets/about-header-decor.svg"
+          alt=""
+        />
 
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="/index.html">Home</a></li>
-        <li><a href="/pages/about.html">About</a></li>
-        <li><a href="/pages/contact.html">Contact</a></li>
-      </ul>
-    </nav>
+        <div class="page-container">
+          <header class="site-header">
+            <a class="brand" href="#" aria-label="myteam home">
+              <img
+                src="./../assets/icons/logo.svg"
+                alt="myteam"
+                width="160"
+                height="40"
+              />
+            </a>
 
-    <section class="directors" aria-labelledby="directors-title">
-      <div class="directors__inner">
-        <h2 class="directors__title" id="directors-title">
-          Meet the directors
-        </h2>
+            <nav class="primary-nav" aria-label="Main navigation">
+              <a href="#">home</a>
+              <a href="#" aria-current="page">about</a>
+            </nav>
 
-        <ul class="directors__grid">
-          <li class="director-card">
-            <img
-              class="director-card__photo"
-              src="/assets/images/nikita-marks.png"
-              alt="Nikita Marks"
-              width="100"
-              height="100"
-            />
-            <h3 class="director-card__name">Nikita Marks</h3>
-            <p class="director-card__role">Founder &amp; CEO</p>
-            <button
-              class="director-card__toggle"
-              type="button"
-              aria-expanded="false"
-              aria-label="More about Nikita Marks"
-            >
-              +
-            </button>
-          </li>
+            <button class="contact-button" type="button">contact us</button>
+          </header>
 
-          <li class="director-card">
-            <img
-              class="director-card__photo"
-              src="/assets/images/cristian-duncan.png"
-              alt="Cristian Duncan"
-              width="100"
-              height="100"
-            />
-            <h3 class="director-card__name">Cristian Duncan</h3>
-            <p class="director-card__role">Co-founder &amp; COO</p>
-            <button
-              class="director-card__toggle"
-              type="button"
-              aria-expanded="false"
-              aria-label="More about Cristian Duncan"
-            >
-              +
-            </button>
-          </li>
+          <div class="about-intro">
+            <h1 id="about-title">About</h1>
 
-          <li class="director-card">
-            <img
-              class="director-card__photo"
-              src="/assets/images/cruz-hamer.png"
-              alt="Cruz Hamer"
-              width="100"
-              height="100"
-            />
-            <h3 class="director-card__name">Cruz Hamer</h3>
-            <p class="director-card__role">Co-founder &amp; CTO</p>
-            <button
-              class="director-card__toggle"
-              type="button"
-              aria-expanded="false"
-              aria-label="More about Cruz Hamer"
-            >
-              +
-            </button>
-          </li>
-
-          <li class="director-card">
-            <img
-              class="director-card__photo"
-              src="/assets/images/drake-heaton.png"
-              alt="Drake Heaton"
-              width="100"
-              height="100"
-            />
-            <h3 class="director-card__name">Drake Heaton</h3>
-            <p class="director-card__role">Business Development Lead</p>
-            <button
-              class="director-card__toggle"
-              type="button"
-              aria-expanded="false"
-              aria-label="More about Drake Heaton"
-            >
-              +
-            </button>
-          </li>
-
-          <li class="director-card">
-            <img
-              class="director-card__photo"
-              src="/assets/images/griffin-wise.png"
-              alt="Griffin Wise"
-              width="100"
-              height="100"
-            />
-            <h3 class="director-card__name">Griffin Wise</h3>
-            <p class="director-card__role">Lead Marketing</p>
-            <button
-              class="director-card__toggle"
-              type="button"
-              aria-expanded="false"
-              aria-label="More about Griffin Wise"
-            >
-              +
-            </button>
-          </li>
-
-          <li class="director-card director-card--quote">
-            <h3 class="director-card__name">Aden Allan</h3>
-
-            <p class="director-card__quote">
-              “Empowered teams create truly amazing products. Set the north star
-              and let them follow it.”
-            </p>
-
-            <div class="director-card__socials">
-              <a href="#" aria-label="Aden Allan on Twitter">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
-                  />
-                </svg>
-              </a>
-              <a href="#" aria-label="Aden Allan on LinkedIn">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"
-                  />
-                </svg>
-              </a>
+            <div class="about-intro__copy">
+              <span class="about-intro__accent" aria-hidden="true"></span>
+              <p>
+                We help companies build dynamic teams made up of top global
+                talent. Using our network of passionate professionals we drive
+                innovation and deliver incredible outcomes. Talented, diverse
+                teams shape the best products and experiences. We’ll bring those
+                teams to you.
+              </p>
             </div>
+          </div>
+        </div>
+      </section>
 
-            <button
-              class="director-card__toggle director-card__toggle--close"
-              type="button"
-              aria-expanded="true"
-              aria-label="Close Aden Allan details"
-            >
-              ×
-            </button>
-          </li>
-        </ul>
-      </div>
-    </section>
+      <section class="directors" aria-labelledby="directors-title">
+        <div class="directors__inner">
+          <h2 class="directors__title" id="directors-title">
+            Meet the directors
+          </h2>
+
+          <ul class="directors__grid" role="list">
+            <li class="director-card">
+              <img
+                class="director-card__photo"
+                src="../assets/images/nikita-marks.png"
+                alt="Nikita Marks"
+                width="100"
+                height="100"
+              />
+              <h3 class="director-card__name">Nikita Marks</h3>
+              <p class="director-card__role">Founder &amp; CEO</p>
+              <button
+                class="director-card__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-label="More about Nikita Marks"
+              >
+                +
+              </button>
+            </li>
+
+            <li class="director-card">
+              <img
+                class="director-card__photo"
+                src="../assets/images/cristian-duncan.png"
+                alt="Cristian Duncan"
+                width="100"
+                height="100"
+              />
+              <h3 class="director-card__name">Cristian Duncan</h3>
+              <p class="director-card__role">Co-founder &amp; COO</p>
+              <button
+                class="director-card__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-label="More about Cristian Duncan"
+              >
+                +
+              </button>
+            </li>
+
+            <li class="director-card">
+              <img
+                class="director-card__photo"
+                src="../assets/images/cruz-hamer.png"
+                alt="Cruz Hamer"
+                width="100"
+                height="100"
+              />
+              <h3 class="director-card__name">Cruz Hamer</h3>
+              <p class="director-card__role">Co-founder &amp; CTO</p>
+              <button
+                class="director-card__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-label="More about Cruz Hamer"
+              >
+                +
+              </button>
+            </li>
+
+            <li class="director-card">
+              <img
+                class="director-card__photo"
+                src="../assets/images/drake-heaton.png"
+                alt="Drake Heaton"
+                width="100"
+                height="100"
+              />
+              <h3 class="director-card__name">Drake Heaton</h3>
+              <p class="director-card__role">Business Development Lead</p>
+              <button
+                class="director-card__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-label="More about Drake Heaton"
+              >
+                +
+              </button>
+            </li>
+
+            <li class="director-card">
+              <img
+                class="director-card__photo"
+                src="../assets/images/griffin-wise.png"
+                alt="Griffin Wise"
+                width="100"
+                height="100"
+              />
+              <h3 class="director-card__name">Griffin Wise</h3>
+              <p class="director-card__role">Lead Marketing</p>
+              <button
+                class="director-card__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-label="More about Griffin Wise"
+              >
+                +
+              </button>
+            </li>
+
+            <li class="director-card">
+              <img
+                class="director-card__photo"
+                src="./../assets/images/avatar-aden.jpg"
+                alt="Aden Allan"
+                width="100"
+                height="100"
+              />
+              <h3 class="director-card__name">Aden Allan</h3>
+              <p class="director-card__role">Account Manager</p>
+              <button
+                class="director-card__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-label="More about Aden Allan"
+              >
+                +
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Decorative shapes -->
+        <div class="directors__deco directors__deco--left" aria-hidden="true">
+          <span class="directors__deco-lines"></span>
+          <span class="directors__deco-dots"></span>
+        </div>
+        <div class="directors__deco directors__deco--right" aria-hidden="true">
+          <span class="directors__deco-square"></span>
+          <span class="directors__deco-lines"></span>
+        </div>
+      </section>
+
+      <section id="clients"></section>
+
+      <section id="cta"></section>
+
+      <footer>
+        <div class="left">
+          <div class="logo">QTest</div>
+
+          <div class="links">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="address">
+          <p>QTest Team</p>
+        </div>
+
+        <div class="right">
+          <div class="social">
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.pinterest.com/">Pinterest</a>
+            <a href="https://x.com/">Twitter</a>
+          </div>
+
+          <p>© 2026 QTest. All rights reserved.</p>
+        </div>
+      </footer>
+    </main>
   </body>
 </html>
