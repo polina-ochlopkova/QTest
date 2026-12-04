@@ -12,6 +12,7 @@ body {
 .directors {
   --directors-bg: #004047;
   --directors-card: #012f34;
+  --directors-card-active: #002529;
   --directors-dark: #002529;
   --directors-square: #2c6269;
   --directors-hole: #014e56;
@@ -110,6 +111,85 @@ body {
 .director-card__toggle:focus-visible {
   background-color: var(--directors-accent);
 }
+
+/* Opened card (quote + socials) */
+
+.director-card--quote {
+  padding-top: 2.25rem;
+  background-color: var(--directors-card-active);
+}
+
+.director-card--quote .director-card__name {
+  margin-bottom: 0.75rem;
+}
+
+.director-card__quote {
+  max-width: 16rem;
+  margin: 0 auto 1.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.director-card__socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.director-card__socials a {
+  display: flex;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.director-card__socials a:hover,
+.director-card__socials a:focus-visible {
+  color: var(--directors-accent);
+  text-decoration: none;
+}
+
+.director-card__socials svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+
+.director-card__toggle--close {
+  background-color: var(--directors-accent);
+}
+
+.director-card__toggle--close:hover {
+  background-color: var(--directors-coral);
+}
+
+/* Quote controls (not used in the current HTML) */
+
+.quote-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.quote-dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 1px solid var(--directors-accent);
+  border-radius: 50%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.quote-dot.active {
+  background-color: var(--directors-accent);
+}
+
+/* ========================================
+   HOME PAGE FEATURES SECTION
+======================================== */
 
 /* Decorative shapes */
 
@@ -210,6 +290,7 @@ body {
   --features-shape: #014e56;
 
   position: relative;
+  overflow: hidden;
   padding: 8.5rem 1rem 8.75rem;
   background-color: var(--features-bg);
   color: #ffffff;
@@ -223,7 +304,6 @@ body {
   margin-inline: auto;
 }
 
-/* Left column */
 .features__line {
   display: block;
   width: 48px;
@@ -241,7 +321,6 @@ body {
   color: #ffffff;
 }
 
-/* Right column */
 .features__list {
   display: flex;
   flex-direction: column;
@@ -297,7 +376,8 @@ body {
   color: #ffffff;
 }
 
-/* Decorative shape, bottom-right corner */
+/* Features decorative shape */
+
 .features__shape {
   position: absolute;
   right: 0;
@@ -312,9 +392,9 @@ body {
     radial-gradient(circle 98px at 100% 98px,
       var(--features-shape) 99%,
       transparent 100%);
+  pointer-events: none;
 }
 
-/* horizontal stripes */
 .features__shape::before {
   content: "";
   position: absolute;
@@ -327,7 +407,6 @@ body {
       transparent 3px 8px);
 }
 
-/* dot grid above the square */
 .features__shape::after {
   content: "";
   position: absolute;
@@ -340,49 +419,68 @@ body {
       transparent 2.5px) 0 0 / 7px 7px;
 }
 
-/* Last director card */
-.director-card--quote {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem 1rem 3rem;
-}
+/* ========================================
+   HOME PAGE HEADER
+======================================== */
 
-.director-card--quote .director-card__name {
-  margin-bottom: 0.75rem;
-  color: var(--directors-accent);
-}
+.site-header {
+  --header-bg: #014e56;
+  --header-dark: #012f34;
+  --header-circle: #2c6269;
+  --header-coral: #f67e7e;
+  --header-mint: #79c8c7;
 
-.director-card__quote {
-  max-width: 240px;
-  margin-bottom: 1rem;
+  position: relative;
+  padding-inline: 1rem;
+  overflow: hidden;
+  background-color: var(--header-bg);
   color: #ffffff;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  font-weight: 600;
 }
 
-.director-card__socials {
+.header__container {
+  position: relative;
+  max-width: 1110px;
+  min-height: 700px;
+  margin-inline: auto;
+  padding: 4.5rem 0 0;
+}
+
+/* Top row: logo, nav, button */
+
+.header__top {
   display: flex;
   align-items: center;
-  gap: 1rem;
 }
 
-.director-card__socials a {
+.header__logo,
+.header__nav a,
+.header__cta {
   color: #ffffff;
-  font-size: 1rem;
-  font-weight: bold;
   text-decoration: none;
 }
 
-.director-card__toggle--close {
-  background-color: var(--directors-accent);
-  color: var(--directors-card);
+.header__logo {
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
-.director-card__toggle--close:hover {
-  background-color: var(--directors-coral);
+.header__logo:hover,
+.header__logo:focus-visible {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.header__nav {
+  margin-right: auto;
+  margin-left: 5rem;
+}
+
+.header__nav ul {
+  display: flex;
+  gap: 2.5rem;
+  margin: 0;
 }
 
 /* ========================================
@@ -538,9 +636,218 @@ body {
   height: 200px;
   background:
     radial-gradient(circle 100px at 100px 100px,
-      var(--testimonials-ring) 99%,
+      var(--header-dark) 99%,
       transparent 100%),
-    linear-gradient(var(--testimonials-square), var(--testimonials-square)) 100px 0 / 100px 100px no-repeat;
+    linear-gradient(var(--header-mint), var(--header-mint)) 100px 100px / 100px 100px no-repeat;
+  pointer-events: none;
+}
+
+/* hole with a mint lower half */
+.decoration--left::before {
+  content: "";
+  position: absolute;
+  top: 67px;
+  left: 67px;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: linear-gradient(180deg,
+      var(--header-bg) 50%,
+      var(--header-mint) 50%);
+}
+
+/* coral dot grid */
+.decoration--left::after {
+  content: "";
+  position: absolute;
+  top: 158px;
+  left: 144px;
+  width: 56px;
+  height: 42px;
+  background: radial-gradient(circle,
+      var(--header-coral) 0 1.5px,
+      transparent 2px) 0 0 / 7px 7px;
+}
+
+/* Bottom decoration */
+
+.decoration--bottom {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  width: 360px;
+  height: 110px;
+  pointer-events: none;
+}
+
+.decoration__disc {
+  position: absolute;
+  right: 159px;
+  bottom: -100px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: var(--header-circle);
+}
+
+.decoration__lines {
+  position: absolute;
+  right: 259px;
+  bottom: 59px;
+  width: 100px;
+  height: 43px;
+  background: repeating-linear-gradient(180deg,
+      var(--header-mint) 0 3px,
+      transparent 3px 8px);
+}
+
+.decoration__shadow,
+.decoration__ring {
+  position: absolute;
+  bottom: -100px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.decoration__shadow {
+  right: 0;
+  border: 67px solid var(--header-dark);
+}
+
+.decoration__ring {
+  right: 25px;
+  border: 67px solid var(--header-coral);
+}
+
+.decoration__square {
+  position: absolute;
+  right: 0;
+  bottom: 60px;
+  width: 44px;
+  height: 44px;
+  background-color: var(--header-mint);
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+  .site-header,
+  .header__container {
+    min-height: 650px;
+  }
+
+  .header__nav {
+    display: none;
+  }
+
+  .header__top {
+    justify-content: space-between;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 6rem;
+    text-align: center;
+  }
+
+  .hero__title {
+    max-width: 600px;
+    margin-inline: auto;
+    font-size: 3.5rem;
+  }
+
+  .hero__content {
+    max-width: 500px;
+    margin-inline: auto;
+  }
+
+  .hero__line,
+  .decoration--left {
+    display: none;
+  }
+
+  .features__inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .features__list {
+    padding-top: 0;
+  }
+
+  .directors__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4.875rem 1.5rem;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 480px) {
+
+  .site-header,
+  .header__container {
+    min-height: 650px;
+  }
+
+  .header__container {
+    padding: 2rem 0.5rem 0;
+  }
+
+  .header__logo {
+    font-size: 1.75rem;
+  }
+
+  .hero {
+    margin-top: 5rem;
+  }
+
+  .hero__title {
+    font-size: 2.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero__description {
+    font-size: 0.875rem;
+  }
+
+  .decoration--bottom {
+    transform: scale(0.7);
+    transform-origin: bottom right;
+  }
+
+  .features {
+    padding: 5rem 1.5rem;
+  }
+
+  .features__title {
+    font-size: 2rem;
+  }
+
+  .feature {
+    gap: 1rem;
+  }
+
+  .directors {
+    padding: 5rem 1.5rem;
+  }
+
+  .directors__title {
+    font-size: 2rem;
+  }
+
+  .directors__grid {
+    grid-template-columns: 1fr;
+    gap: 4.5rem;
+  }
 }
 
 .testimonials__deco--right::before {
@@ -584,3 +891,91 @@ body {
     display: none;
   }
 }
+.header__nav a {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.header__nav a:hover,
+.header__nav a:focus-visible {
+  color: var(--header-mint);
+  text-decoration: none;
+}
+
+.header__cta {
+  padding: 0.75rem 2.25rem;
+  border: 2px solid #ffffff;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition:
+    background-color var(--transition-base),
+    color var(--transition-base);
+}
+
+.header__cta:hover,
+.header__cta:focus-visible {
+  background-color: #ffffff;
+  color: var(--header-bg);
+  text-decoration: none;
+}
+
+/* Hero content */
+
+.hero {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  margin-top: 8rem;
+}
+
+.hero__title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 5.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.hero__title::before {
+  content: url(./../assets/Group\ 8.svg );
+  position: absolute;
+  left: -165px;
+}
+
+.hero__title span {
+  color: var(--header-coral);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__line {
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-bottom: 5rem;
+  background-color: var(--header-mint);
+}
+
+.hero__description {
+  max-width: 445px;
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+/* Left decoration: ring centred on the screen edge */
+
+.decoration--left {
+  position: absolute;
+  z-index: 1;
+  top: 251px;
+  left: -100px;}
