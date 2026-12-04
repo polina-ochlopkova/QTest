@@ -431,7 +431,6 @@ body {
   --header-mint: #79c8c7;
 
   position: relative;
-  min-height: 700px;
   padding-inline: 1rem;
   overflow: hidden;
   background-color: var(--header-bg);
