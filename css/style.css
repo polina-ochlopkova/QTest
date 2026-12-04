@@ -941,6 +941,12 @@ body {
   letter-spacing: -0.02em;
 }
 
+.hero__title::before {
+  content: url(./../assets/Group\ 8.svg );
+  position: absolute;
+  left: -165px;
+}
+
 .hero__title span {
   color: var(--header-coral);
 }
@@ -972,4 +978,4 @@ body {
   position: absolute;
   z-index: 1;
   top: 251px;
-  left: -100px;
+  left: -100px;}
