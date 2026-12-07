@@ -1107,5 +1107,5 @@ footer .right > p {
 
 body {
   max-width: 1440px;
-  margin-inline: auto;
+  margin-inline: auto !important;
 }
