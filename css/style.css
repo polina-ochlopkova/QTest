@@ -1104,3 +1104,8 @@ footer .right > p {
   text-decoration: none;
   transition: background-color var(--transition-base);
 }
+
+body {
+  max-width: 1440px;
+  margin-inline: auto;
+}
