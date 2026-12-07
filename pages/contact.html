@@ -1,95 +1,79 @@
 <!doctype html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Contact | QTest</title>
-      <link rel="stylesheet" href="css/style.css" />
-    </head>
-    <body>
-      <header>
-        <h1>Contact Us</h1>
+<html lang="en">
 
-        <nav aria-label="Main navigation">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="contact.html">Contacts</a></li>
-          </ul>
-        </nav>
-      </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | QTest</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
 
-      <main>
-        <section aria-labelledby="contact-info">
-          <h2 id="contact-info">Contact Information</h2>
+<body>
+  <header>
+    <button id="contact_button">Contact Us</button>
 
-          <address>
-            Email:
-            <a href="mailto:info@qtest.com">info@qtest.com</a>
-            <br />
-            Phone:
-            <a href="tel:+37060000000">+370 600 00000</a>
-          </address>
-        </section>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <section aria-labelledby="contact-form">
-          <h2 id="contact-form">Send Us a Message</h2>
+  <main>
+    <section aria-labelledby="contact-info">
+      <h2 id="contact">Contact </h2>
+      <h4>Ask us about</h4>
+      <p>The quality of our talent network</p>
+      <p>Usage & implementation of our software</p>
+      <p>How we help drive innovation</p>
+    </section>
 
-          <form action="#" method="post">
-            <div>
-              <label for="name">Your Name:</label>
-              <input type="text" id="name" name="name" required />
-            </div>
+    <section aria-labelledby="contact-form">
+      <form id="contact-form" action="#" method="post">
+        <div>
+          <input type="text" id="name" name="name" placeholder="Name" required />
 
-            <div>
-              <label for="email">Your Email:</label>
-              <input type="email" id="email" name="email" required />
-            </div>
+          <input type="email" id="email" name="email" placeholder="Email Address" required />
 
-            <div>
-              <label for="subject">Subject:</label>
-              <input type="text" id="subject" name="subject" required />
-            </div>
+          <input type="text" id="subject" name="subject" placeholder="Company Name" required />
 
-            <div>
-              <label for="message">Your Message:</label>
-              <textarea
-                id="message"
-                name="message"
-                rows="5"
-                required
-              ></textarea>
-            </div>
+          <input type="text" id="title" name="title" placeholder="Title" />
 
-            <button type="submit">Send Message</button>
-          </form>
-        </section>
-      </main>
-
-      <footer>
-        <div class="left">
-          <div class="logo">QTest</div>
-
-          <div class="links">
-            <a href="../index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-          </div>
+          <textarea id="message" name="message" placeholder="Message" rows="5" required></textarea>
         </div>
 
-        <div class="address">
-          <p>QTest Team</p>
-        </div>
+        <button id="contact_button" type="submit">submit</button>
+      </form>
+    </section>
+  </main>
 
-        <div class="right">
-          <div class="social">
-            <a href="https://www.facebook.com/">Facebook</a>
-            <a href="https://www.pinterest.com/">Pinterest</a>
-            <a href="https://x.com/">Twitter</a>
-          </div>
+  <footer>
+    <div class="left">
+      <div class="logo">QTest</div>
 
-          <p>© 2026 QTest. All rights reserved.</p>
-        </div>
-      </footer>
-    </body>
-  </html>
+      <div class="links">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+
+    <div class="address">
+      <p>QTest Team</p>
+    </div>
+
+    <div class="right">
+      <div class="social">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.pinterest.com/">Pinterest</a>
+        <a href="https://x.com/">Twitter</a>
+      </div>
+
+      <p>© 2026 QTest. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
 </html>
