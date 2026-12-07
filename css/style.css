@@ -116,6 +116,12 @@ body {
   text-decoration: none;
 }
 
+.cta__button:hover {
+  background-color: #002529;
+  color: #fff;
+  text-decoration: none;
+}
+
 /* Footer */
 footer {
   background-color: #002529;
