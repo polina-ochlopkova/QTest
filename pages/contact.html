@@ -8,19 +8,29 @@
     <link rel="stylesheet" href="../css/variables.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="/css/style1.css" />
   </head>
+
   <body>
-    <header>
-      <h1>Contact Us</h1>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="myteam home">
+        <img
+          src="./../assets/icons/logo.svg"
+          alt="myteam"
+          width="160"
+          height="40"
+        />
+      </a>
 
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#">home</a>
+        <a href="#" aria-current="page">about</a>
       </nav>
-    </header>
 
+      <button class="contact-button" type="button">contact us</button>
+    </header>
     <main>
       <section aria-labelledby="contact-info">
         <h2 id="contact-info">Contact Information</h2>

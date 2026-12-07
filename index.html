@@ -12,18 +12,139 @@
   </head>
 
   <body>
-    <h1>QTest</h1>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
 
+<header class="site-header">
+  <div class="header__container">
+    <div class="header__top">
+      <a href="index.html" class="header__logo">myteam</a>
+
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul role="list">
+          <li><a href="index.html">home</a></li>
+          <li><a href="pages/about.html">about</a></li>
+        </ul>
+      </nav>
+
+      <a href="pages/contact.html" class="header__cta">contact us</a>
+    </div>
+
+    <div class="hero">
+      <h1 class="hero__title">
+        Find the<br />
+        best <span>talent</span>
+      </h1>
+
+      <div class="hero__content">
+        <span class="hero__line" aria-hidden="true"></span>
+
+        <p class="hero__description">
+          Finding the right people and building high performing teams can be
+          hard. Most companies aren't tapping into the abundance of global
+          talent. We're about to change that.
+        </p>
+      </div>
+    </div>
+
+    <div class="decoration decoration--bottom" aria-hidden="true">
+      <span class="decoration__disc"></span>
+      <span class="decoration__lines"></span>
+      <span class="decoration__shadow"></span>
+      <span class="decoration__ring"></span>
+      <span class="decoration__square"></span>
+    </div>
+  </div>
+
+  <!-- <div class="decoration decoration--left" aria-hidden="true"></div> -->
+</header>
+    <section class="features" aria-labelledby="features-title">
+      <div class="features__inner">
+        <div class="features__intro">
+          <span class="features__line" aria-hidden="true"></span>
     <section class="directors"></section>
 
     <section id="features"></section>
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="testimonials__inner">
+        <h2 class="testimonials__title" id="testimonials-title">
+          Delivering real results for top<br />
+          companies. Some of our
+          <span class="testimonials__accent">success stories.</span>
+        </h2>
+
+        <ul class="testimonials__list" role="list">
+          <li class="testimonial">
+            <blockquote class="testimonial__quote">
+              <p>
+                “The team perfectly fit the specialized skill set required. They
+                focused on the most essential features helping us launch the
+                platform eight months faster than planned.”
+              </p>
+            </blockquote>
+            <p class="testimonial__name">Kady Baker</p>
+            <p class="testimonial__role">Product Manager at Bookmark</p>
+            <img
+              class="testimonial__avatar"
+              src="assets/images/kady-baker.png"
+              alt="Kady Baker"
+              width="68"
+              height="68"
+            />
+          </li>
+
+          <li class="testimonial">
+            <blockquote class="testimonial__quote">
+              <p>
+                “We needed to automate our entire onboarding process. The team
+                came in and built out the whole journey. Since going live, user
+                retention has gone through the roof!”
+              </p>
+            </blockquote>
+            <p class="testimonial__name">Alysha Reese</p>
+            <p class="testimonial__role">Founder of Manage</p>
+            <img
+              class="testimonial__avatar"
+              src="assets/images/alysha-reese.png"
+              alt="Alysha Reese"
+              width="68"
+              height="68"
+            />
+          </li>
+
+          <li class="testimonial">
+            <blockquote class="testimonial__quote">
+              <p>
+                “Amazing. Our team helped us build an app that delivered a new
+                experience for hiring a physio. The launch was an instant
+                success with 100k downloads in the first month.”
+              </p>
+            </blockquote>
+            <p class="testimonial__name">Arthur Clarke</p>
+            <p class="testimonial__role">Co-founder of MyPhysio</p>
+            <img
+              class="testimonial__avatar"
+              src="assets/images/arthur-clarke.png"
+              alt="Arthur Clarke"
+              width="68"
+              height="68"
+            />
+          </li>
+        </ul>
+      </div>
+
+      <!-- Decorative shapes -->
+      <div
+        class="testimonials__deco testimonials__deco--left"
+        aria-hidden="true"
+      >
+        <span class="testimonials__deco-lines"></span>
+      </div>
+      <div
+        class="testimonials__deco testimonials__deco--right"
+        aria-hidden="true"
+      >
+        <span class="testimonials__deco-lines"></span>
+      </div>
+    </section>
 
     <section class="cta">
       <h2>Ready to get started?</h2>
